@@ -1,0 +1,5 @@
+{
+  "name": "MessMate - Smart Mess Management System",
+  "description": "A comprehensive mess management application featuring automated meal rate calculations, expense tracking, deposit management, and a real-time chat system for housemates.",
+  "requestFramePermissions": []
+}
